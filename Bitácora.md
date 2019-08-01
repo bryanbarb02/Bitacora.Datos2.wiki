@@ -15,8 +15,8 @@
 30/07/2019
 * Actividad uso de memoria 
 * Sistema Operativo
- * Sin abstracción de memoria
- * Separación Física
- * Reubicación estática
- * Memoria virtual     
+1.   Sin abstracción de memoria
+2.   Separación Física
+3.   Reubicación estática
+4.   Memoria virtual     
 
