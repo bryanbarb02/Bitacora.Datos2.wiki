@@ -62,8 +62,12 @@
  
 
 * **Punteros**
-
-
+* El programador puede manipular la memoria.
+* No almacena el valor, señala donde está la variable.
+* Almacena una referencia hacia un valor.
+* Es un tipo de dato especial(en C).
+* Cuando declara un puntero se reserva un espacio de memoria.
+* El espacio de memoria es equivalente a un integer.
 
 ***
 
