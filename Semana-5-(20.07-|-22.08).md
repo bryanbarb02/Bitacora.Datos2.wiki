@@ -26,7 +26,9 @@
 ***
 
 22/08/2019
+
 ## Quiz#2
+## Actividad: Conceptos de Algoritmo.
 
 # Algoritmo
 * Finito
