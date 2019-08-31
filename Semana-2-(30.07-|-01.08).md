@@ -1,5 +1,5 @@
-30/07/2019
-* Actividad: Uso de memoria 
+_30/07/2019_
+## Actividad: Uso de memoria 
 
 # **Sistema Operativo**
 * Procesa las funciones principales.
@@ -39,5 +39,5 @@
 
 ***
 
-01/08/2019
+_01/08/2019_
 * Sin lección
