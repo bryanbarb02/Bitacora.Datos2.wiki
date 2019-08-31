@@ -10,9 +10,9 @@
 * Cada Stack Frame corresponde a una llamada a esa función.
 * Cuando se retorna la llamada el Stack Frame es removido.
 * Cada Stack Frame almacena 3 funciones:
-      1. Variables automaticas.
-      2. Numero de linea que se está llamando.
-      3. Argumentos o paramentros de la función que se está llamando.
+      * Variables automaticas.
+      * Numero de linea que se está llamando.
+      * Argumentos o paramentros de la función que se está llamando.
 * El programador interactua indirectamente(llamados o returns de métodos).
 
 ### Cuándo se usa?
@@ -37,16 +37,16 @@
 * Solo no se puede llegar a interactuar con el Heap utilizando otros lenguajes de programación.
 * Se tiene un API.
 * malloc:
-      1. Asigna un solo bloque de memoria.
-      2. Obtiene el puntero que nos da la dirección de memoria.
-      3. Reserve un bloque de memoria y reserva un puntero. 
+      * Asigna un solo bloque de memoria.
+      * Obtiene el puntero que nos da la dirección de memoria.
+      * Reserve un bloque de memoria y reserva un puntero. 
 * calloc:
-      1. Se inicia a 0 el contenido de cada elemento del array dinámico.
-      2. Asigna múltiples bloques de memoria y los inicializa en 0.
+      * Se inicia a 0 el contenido de cada elemento del array dinámico.
+      * Asigna múltiples bloques de memoria y los inicializa en 0.
 * realloc:
-      1. Asigna/cambia el tamaño.
+      * Asigna/cambia el tamaño.
 * free:
-      1. librera memoria.
+      * Librera memoria.
 
 ### Cuándo se usa?
 * Cuando necesito asignar bloques de memoria largos.
