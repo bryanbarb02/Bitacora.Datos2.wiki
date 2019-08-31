@@ -1,11 +1,9 @@
-23/07/2019
-* Presentación 
-* Lectura de carta al estudiante 
-* Actividad: Conceptos Datos I
+_23/07/2019_
+## Presentación 
+## Lectura de carta al estudiante 
+## Actividad: Conceptos Datos I
 
 ***
 
-25/07/2019 
+_25/07/2019_ 
 * Sin lección 
-
-***
