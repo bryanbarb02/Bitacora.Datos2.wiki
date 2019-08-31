@@ -2,7 +2,7 @@
 # **Stack and Heap**
 
 ## Stack
-   * Cuando un programa se está ejecutando se le llama proceso.
+* Cuando un programa se está ejecutando se le llama proceso.
    * Memory layout
    * En memoria se crea una sola versión del código aunque se ejecute varios procesos de un mismo programa
    * Heap crece hacia arriba y el Stack crece hacia abajo.  
@@ -15,15 +15,15 @@
       3. Argumentos o paramentros de la función que se está llamando.
    * El programador interactua indirectamente(llamados o returns de métodos).
 
-* Cuándo se usa?
+### Cuándo se usa?
    * Cuando hay que guardar variables pequeñas.
    * Las variables existen mientras se ejecute la función
 
-* Ventajas.
+### Ventajas.
    * Memoria temporalmente independiente.
    * Eficiente: tiempo y espacio.
    * Copias locales.
-* Desventajas.
+### Desventajas.
    * Poco tiempo de vida.
    * No permite comunicación entre quien hace el llamado y quien está dentro.
 
@@ -33,7 +33,7 @@
    * No se secciona automáticamente.
    * El programador interactua directamente con el Heap.
 
-* Como comunicarse con el Heap:
+### Como comunicarse con el Heap:
    * Solo no se puede llegar a interactuar con el Heap utilizando otros lenguajes de programación.
    * Se tiene un API.
    * malloc:
@@ -48,20 +48,20 @@
    * free:
       1. librera memoria.
 
-* Cuándo se usa?
+### Cuándo se usa?
    * Cuando necesito asignar bloques de memoria largos.
    * Requiere una variable durante mucho tiempo.
    * Estructuras que crecen dinamicamente.
 
-* Ventajas.
+### Ventajas.
    * Más tiempo de vida.
    * Tamaño: se define cuanto tamaño se necesita.
-* Desventajas:
+### Desventajas:
    * Requiere más trabajo.
    * Más bugs.
  
 
-* **Punteros**
+# **Punteros**
 * El programador puede manipular la memoria.
 * No almacena el valor, señala donde está la variable.
 * Almacena una referencia hacia un valor.
