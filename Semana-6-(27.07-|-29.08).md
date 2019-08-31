@@ -1,4 +1,7 @@
 27/08/2019
+* Lectura Proyecto#1.
+* Entrega Quiz#2.
+
 * Continuación Complejidad Computacional.
 * Rendimiento de la CPU.
 * Instrucciones Elementales.
