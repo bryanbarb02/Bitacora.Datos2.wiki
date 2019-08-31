@@ -1,4 +1,4 @@
-27/08/2019
+_27/08/2019_
 ## Lectura Proyecto#1.
 ## Entrega Quiz#2.
 
@@ -83,6 +83,9 @@ Factorial: N!
 
 ### Como lidiar con las condiciones?
 
+***
+
+29/08/2019
 # Pathfinding.
 * Ruta más corta entre dos puntos.
 * Basado en el Dijkstra.
@@ -121,13 +124,3 @@ Factorial: N!
    * dx = abs(targetX - currentX);
    * dy = abs(targetY - currentY);
    * h = dx + dy;
-
-
-
-
-
-
-
-***
-
-29/08/2019
