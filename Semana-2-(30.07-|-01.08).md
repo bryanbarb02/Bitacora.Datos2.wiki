@@ -1,5 +1,6 @@
 30/07/2019
 * Actividad: Uso de memoria 
+``
 **Sistema Operativo**
    * Procesa las funciones principales.
    * Tiene los recursos pasa poder funcionar.
