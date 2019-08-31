@@ -85,7 +85,8 @@ Factorial: N!
 
 ***
 
-29/08/2019
+_29/08/2019_
+
 # Pathfinding.
 * Ruta más corta entre dos puntos.
 * Basado en el Dijkstra.
