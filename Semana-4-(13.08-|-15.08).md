@@ -4,7 +4,7 @@
 
 * Especificar el tipo de dato que se está guardando para saber cuantos bits se van a guardar en memoria.
 * Se necesita el operador de asistencia para asignar el valor al puntero (& operador: ampersand).
-* * operador: obtiene el valor. Retorna el valor que se está deferenciando.
+* " * " operador: obtiene el valor. Retorna el valor que se está deferenciando.
 * "bad value": dirección de memoria aleatoria.
 * Siempre se inicializan los punteros con un valor a Null ó 0 para referenciarlo.
 * No se deferencia un puntero hacia NUll.
