@@ -1,7 +1,7 @@
 06/08/2019
 # **Stack and Heap**
 
-* Stack
+## Stack
    * Cuando un programa se está ejecutando se le llama proceso.
    * Memory layout
    * En memoria se crea una sola versión del código aunque se ejecute varios procesos de un mismo programa
@@ -28,7 +28,7 @@
    * No permite comunicación entre quien hace el llamado y quien está dentro.
 
 
-* Heap
+## Heap
    * Sección del memory layout.
    * No se secciona automáticamente.
    * El programador interactua directamente con el Heap.
