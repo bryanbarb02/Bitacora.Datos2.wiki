@@ -1,5 +1,5 @@
 06/08/2019
-***Stack and Heap**
+* **Stack and Heap**
 
 * Stack
    * Cuando un programa se está ejecutando se le llama proceso.
@@ -29,12 +29,40 @@
 
 
 * Heap
-   * Definición
-   * Uso
-   * Ventajas y Desventajas 
-* Punteros
-   * Definición
-   * Uso
+   * Sección del memory layout.
+   * No se secciona automáticamente.
+   * El programador interactua directamente con el Heap.
+
+* Como comunicarse con el Heap:
+   * Solo no se puede llegar a interactuar con el Heap utilizando otros lenguajes de programación.
+   * Se tiene un API.
+   * malloc:
+      1. Asigna un solo bloque de memoria.
+      2. Obtiene el puntero que nos da la dirección de memoria.
+      3. Reserve un bloque de memoria y reserva un puntero. 
+   * calloc:
+      1. Se inicia a 0 el contenido de cada elemento del array dinámico.
+      2. Asigna múltiples bloques de memoria y los inicializa en 0.
+   * realloc:
+      1. Asigna/cambia el tamaño.
+   * free:
+      1. librera memoria.
+
+* Cuándo se usa?
+   * Cuando necesito asignar bloques de memoria largos.
+   * Requiere una variable durante mucho tiempo.
+   * Estructuras que crecen dinamicamente.
+
+* Ventajas.
+   * Más tiempo de vida.
+   * Tamaño: se define cuanto tamaño se necesita.
+* Desventajas:
+   * Requiere más trabajo.
+   * Más bugs.
+ 
+
+* **Punteros**
+
 
 
 ***
