@@ -1,5 +1,5 @@
 06/08/2019
-**Stack and Heap**
+***Stack and Heap**
 
 * Stack
    * Cuando un programa se está ejecutando se le llama proceso.
