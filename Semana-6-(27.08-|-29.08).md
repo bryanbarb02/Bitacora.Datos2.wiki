@@ -82,6 +82,9 @@ Factorial: N!
 * Dos o más llaves tienen el mismo indice.
 
 ### Como lidiar con las condiciones?
+* Propagar los registros: Buscar funciones que distribuyan muy aleatoriamente los registros podemos evitar "agrupaciones" de llaves que produzcan las mismas direcciones.
+* Usar memoria extra: Se basa en poner un espacio de direcciones posibles mucho más grande que el número de registros a usar, de modo que si vamos a insertar 100 registros un espacio de 500 direcciones nos da una mejor opción de esparcir mejor.
+* Colocar más de un registro en una dirección: A diferencia de los casos anteriores donde cada dirección almacena únicamente un registro, este concepto se basa en "buckets" o cubetas de datos en cada dirección, ahí se colocan algunos de los registros que colisionan de manera que al hacer una búsqueda debemos recuperar la cubeta entera y ahí buscar por el registro deseado. 
 
 ***
 
