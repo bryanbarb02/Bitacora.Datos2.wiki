@@ -128,3 +128,75 @@ _19/09/2019_
    * Código repetido que se puede centralizar en un solo lugar.
 * Opacidad.
    * Código difícil de entender.
+
+# Algoritmos Geneticos
+* Búsqueda inteligente para solucionar un problema.
+* Simular el proceso de selección natural.
+* Selección Natural.
+* Genetic Inter.
+* Mutación.
+* Recombinación.
+
+### Como puede representar la solución.
+* Encontrar una solución dominante(Rep. Genética).
+* Solución de Fitness.
+
+### Conceptos
+* Células: contienen cromosomas (cadenas de ADN).
+* Cromosomas: conjunto de genes (Bloques de ADN).
+* Genotipo: colección de genes.
+* Reproducción: combinación de genes.
+* Mutación: errores durante la reproducción.
+* Fitness: que tanto puede reproducirse un individuo antes de morir.
+
+### Como funciona
+* Con una población random.
+* Se calcula el fitness a cada generación para mantener a los más aptos.
+
+### Cunado se detiene
+* Numero de generaciones.
+* No hay cambios genéticos.
+* Encontrar un individuo con ciertas características.
+* Puede que nunca se encuentre una solución.
+
+### Definiciones
+* Individuo: posible solución.
+* Población: grupo de individuos.
+* Espacio de búsqueda: todas las posibles soluciones al problema.
+* Cromosomas: identificador de un individuo.
+* Razgo.
+* Genoma: colección de cromosomas en un individuo.
+
+### Posibles soluciones
+* Usando arreglos de bits.
+* Usando representaciones de tamaño fijo.
+
+### Vectores de bits
+* Un arreglo que guarda bits (0, 1).
+
+### Ahorro de espacio
+* Tiene menos costo un arreglo de bits.
+* Uso eficiente de los recursos.
+* Usado para compilar datos encriptados o adyacentes.
+
+## Función Fitness
+* Medir la cantidad de todas las posibles soluciones.
+* Definir cual solución tiene mayor probabilidad de reproducirse y de sobrevivir.
+
+##Población inicial
+* Se genera aleatoriamente.
+* El tamaño depende del problema.
+* Poblaciones muy grandes requieren más recursos.
+
+## Selección
+* Se selecciona parte de la población apartir del fitness para crear nueva población.
+
+## Reproducción
+* Cruce, mutación, invención.
+
+## Mutación e invención
+* Probabilidad baja (Mutación).
+* Probabilidad muy baja (Invención).
+* Mutación: 
+   * Selecciona un bit random y la aplica un 1.
+   * Selecciona X cantidad de individuos y les aplica un 1
