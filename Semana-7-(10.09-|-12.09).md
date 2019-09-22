@@ -71,7 +71,7 @@ Es una simplificación de la realidad.
 ## Patrones Estructurales
 * Asociado a tiempo de ejecución cuando es en objetos.
 
-## Facade
+## Patrón Facade
 * Proveer una interface que simplifica las operaciones.
 * Crea un único punto de entrada para simplificar el uso.
 * El cliente no tiene acceso directamente al sistema
@@ -94,14 +94,3 @@ Es una simplificación de la realidad.
 
 ### Cuando aplica:
 * Cuando las clases de trabajo no son compatibles.
-
-
-
-
-
-
-
-
-
-
-
