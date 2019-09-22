@@ -183,7 +183,7 @@ _19/09/2019_
 * Medir la cantidad de todas las posibles soluciones.
 * Definir cual solución tiene mayor probabilidad de reproducirse y de sobrevivir.
 
-##Población inicial
+## Población inicial
 * Se genera aleatoriamente.
 * El tamaño depende del problema.
 * Poblaciones muy grandes requieren más recursos.
