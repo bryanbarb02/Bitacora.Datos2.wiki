@@ -2,7 +2,6 @@
 * Implementación de espejado de datos.
 * Uso frecuente.
 * Tolerancia a fallos.
-* 
 
 ## Raid 2
 * No se usa actualmente.
